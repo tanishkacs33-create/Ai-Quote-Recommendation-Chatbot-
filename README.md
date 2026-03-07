@@ -1,9 +1,9 @@
-# Sentiment-Sage: NLP Quote Recommender
+# QuoteGenie.ai: NLP Quote Recommender
 An intelligent conversational agent that uses NLP to understand user emotions and recommend contextually relevant quotes.
 
 ## 🚀 Features
 - **Real-time Intent Detection**: Uses Rasa-inspired keyword mapping to identify user mood.
-- **AI-Powered**: Integrated with Google Gemini 1.5 Flash for high-quality responses.
+- **AI-Powered**: Integrated with Google Gemini 2.5 Flash for high-quality responses.
 - **Modern UI**: Built with React and Vite for a standard, responsive experience.
 
 ## 👥 Project Team (LNCT Bhopal)
