@@ -7,9 +7,9 @@ An intelligent conversational agent that uses NLP to understand user emotions an
 - **Modern UI**: Built with React and Vite for a standard, responsive experience.
 
 ## 👥 Project Team (LNCT Bhopal)
-- **Anurag Mishra** - Lead Developer
-- **Bhavin Suryavanshi** - Backend & NLU Logic
-- **Tanishka Saxena** - Frontend & UI/UX
+- **Tanishka Saxena** - Lead Developer
+- **Anurag Mishra** - Backend & NLU Logic
+- **Bhavin Suryavanshi** - Frontend & UI/UX
 
 ## 🛠️ Tech Stack
 - **Frontend**: React.js, Axios
